@@ -22,6 +22,9 @@ chitfund-frontend/dist/
 # AWS resource IDs (contain account numbers)
 aws-resources.txt
 
+# Android local SDK path (varies per machine — SSD on dev, CI uses ANDROID_HOME)
+**/android/local.properties
+
 # IDE / OS
 .idea/
 *.iml
